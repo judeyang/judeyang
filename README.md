@@ -13,7 +13,7 @@
 <p>
   <a href="https://fatepaw.judeyang.com/knowledge/">玄学生活指南</a> &nbsp; / &nbsp;
   <a href="https://github.com/judeyang/judeyang-skills">Agent Skills</a> &nbsp; / &nbsp;
-  <a href="https://github.com/judeyang?tab=repositories">全部仓库</a>
+  <a href="https://x.com/hrightlab">X · @hrightlab</a>
 </p>
 
 <p>
@@ -103,7 +103,7 @@
 
 <p>
   <a href="https://github.com/judeyang?tab=repositories">浏览全部仓库 ↗</a> &nbsp; · &nbsp;
-  <a href="https://fatepaw.judeyang.com/knowledge/">玄学生活指南 ↗</a>
+  <a href="https://x.com/hrightlab">关注更新 ↗</a>
 </p>
 
 <sub>Built for daily life. Shared to be used.</sub>

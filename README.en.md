@@ -13,7 +13,7 @@
 <p>
   <a href="https://fatepaw.judeyang.com/knowledge/">Life Guide</a> &nbsp; / &nbsp;
   <a href="https://github.com/judeyang/judeyang-skills">Agent Skills</a> &nbsp; / &nbsp;
-  <a href="https://github.com/judeyang?tab=repositories">All Repositories</a>
+  <a href="https://x.com/hrightlab">X · @hrightlab</a>
 </p>
 
 <p>
@@ -103,7 +103,7 @@ A few lightweight games and everyday experiments on the side.
 
 <p>
   <a href="https://github.com/judeyang?tab=repositories">Browse All Repositories ↗</a> &nbsp; · &nbsp;
-  <a href="https://fatepaw.judeyang.com/knowledge/">Life Guide ↗</a>
+  <a href="https://x.com/hrightlab">Follow on X ↗</a>
 </p>
 
 <sub>Built for daily life. Shared to be used.</sub>
